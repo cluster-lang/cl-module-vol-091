@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-4008: Test Suite
+import "../gpf_4008.zk"
+
+fn test_run():
+    res := packet_frame_len_4008(1024, 16)
+    if res != 1040 + 4008: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-4008!")

@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-5688: Test Suite
+import "../gpf_5688.zk"
+
+fn test_run():
+    res := packet_frame_len_5688(1024, 16)
+    if res != 1040 + 5688: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-5688!")

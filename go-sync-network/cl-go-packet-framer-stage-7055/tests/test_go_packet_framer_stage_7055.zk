@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-7055: Test Suite
+import "../gpf_7055.zk"
+
+fn test_run():
+    res := packet_frame_len_7055(1024, 16)
+    if res != 1040 + 7055: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-7055!")

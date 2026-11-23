@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-8814: Test Suite
+import "../gpf_8814.zk"
+
+fn test_run():
+    res := packet_frame_len_8814(1024, 16)
+    if res != 1040 + 8814: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-8814!")

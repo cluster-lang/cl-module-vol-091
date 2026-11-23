@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-8690: Test Suite
+import "../gpf_8690.zk"
+
+fn test_run():
+    res := packet_frame_len_8690(1024, 16)
+    if res != 1040 + 8690: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-8690!")

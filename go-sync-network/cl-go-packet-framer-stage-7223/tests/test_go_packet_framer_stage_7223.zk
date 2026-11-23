@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-7223: Test Suite
+import "../gpf_7223.zk"
+
+fn test_run():
+    res := packet_frame_len_7223(1024, 16)
+    if res != 1040 + 7223: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-7223!")

@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-4701: Test Suite
+import "../gpf_4701.zk"
+
+fn test_run():
+    res := packet_frame_len_4701(1024, 16)
+    if res != 1040 + 4701: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-4701!")

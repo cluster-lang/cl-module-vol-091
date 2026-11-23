@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-8126: Test Suite
+import "../gpf_8126.zk"
+
+fn test_run():
+    res := packet_frame_len_8126(1024, 16)
+    if res != 1040 + 8126: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-8126!")

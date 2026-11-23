@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-7972: Test Suite
+import "../gpf_7972.zk"
+
+fn test_run():
+    res := packet_frame_len_7972(1024, 16)
+    if res != 1040 + 7972: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-7972!")

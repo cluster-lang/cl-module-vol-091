@@ -1,0 +1,10 @@
+// cl-go-packet-framer-stage-6627: Test Suite
+import "../gpf_6627.zk"
+
+fn test_run():
+    res := packet_frame_len_6627(1024, 16)
+    if res != 1040 + 6627: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-go-packet-framer-stage-6627!")
